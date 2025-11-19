@@ -1,0 +1,408 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>CompareCart | Smarter Online Shopping Comparisons</title>
+    <meta
+      name="description"
+      content="Mobile-first comparison hub that helps online shoppers weigh services, pricing, and perks at a glance."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+    <script defer src="script.js"></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#comparison">Skip to comparison</a>
+    <header class="site-header">
+      <div class="brand">
+        <span class="logo-dot" aria-hidden="true"></span>
+        <div>
+          <span class="brand-name">CompareCart</span>
+          <span class="brand-tagline">Shop smarter in seconds</span>
+        </div>
+      </div>
+      <nav class="site-nav" aria-label="Primary navigation">
+        <a href="#benefits">Benefits</a>
+        <a href="#comparison">Compare</a>
+        <a href="#insights">Insights</a>
+      </nav>
+      <button class="nav-cta">Get price alerts</button>
+    </header>
+    <main>
+      <section class="hero" aria-labelledby="hero-title">
+        <div class="hero-text">
+          <p class="eyebrow">Mobile-first shopping companion</p>
+          <h1 id="hero-title">
+            Compare delivery services & pricing on any device
+          </h1>
+          <p class="hero-copy">
+            Track fees, perks, and shipping speeds side-by-side. Built for quick
+            decisions when you’re shopping on your phone, tablet, or desktop.
+          </p>
+          <div class="hero-actions">
+            <a class="btn primary" href="#comparison">See comparisons</a>
+            <button class="btn ghost" data-scroll-target="#insights">
+              Learn how it works
+            </button>
+          </div>
+          <div class="hero-metrics">
+            <article>
+              <p class="metric-label">Avg. shopper savings</p>
+              <p class="metric-value">$28 / cart</p>
+            </article>
+            <article>
+              <p class="metric-label">Services tracked</p>
+              <p class="metric-value">46</p>
+            </article>
+            <article>
+              <p class="metric-label">Updates each week</p>
+              <p class="metric-value">120+</p>
+            </article>
+          </div>
+        </div>
+        <div class="hero-card">
+          <p class="card-label">Live shopper pulse</p>
+          <div class="pulse">
+            <div>
+              <span class="pulse-value">62%</span>
+              <span class="pulse-text">Choose Free & Fast</span>
+            </div>
+            <ul>
+              <li>
+                <span>Best for families</span>
+                <strong>SwiftCart + PerkPass</strong>
+              </li>
+              <li>
+                <span>Best for students</span>
+                <strong>EcoMart Flex</strong>
+              </li>
+              <li>
+                <span>Best for gift rush</span>
+                <strong>PrimeBox Ultra</strong>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <section class="priority-panel" aria-labelledby="priority-title">
+        <div>
+          <p class="eyebrow">Instant guidance</p>
+          <h2 id="priority-title">Tap a priority &amp; highlight the best fit</h2>
+          <p>
+            We surface the services that match what matters—budget, balance, or
+            premium speed.
+          </p>
+        </div>
+        <div
+          class="priority-buttons"
+          role="tablist"
+          aria-label="Shopping priorities"
+        >
+          <button
+            class="priority-btn is-active"
+            role="tab"
+            aria-selected="true"
+            data-priority="budget"
+          >
+            Stretch my budget
+          </button>
+          <button
+            class="priority-btn"
+            role="tab"
+            aria-selected="false"
+            data-priority="balanced"
+          >
+            Balanced value
+          </button>
+          <button
+            class="priority-btn"
+            role="tab"
+            aria-selected="false"
+            data-priority="premium"
+          >
+            Need it fastest
+          </button>
+        </div>
+        <p id="priority-update" class="visually-hidden" aria-live="polite">
+          Highlighting services for budget shoppers.
+        </p>
+      </section>
+
+      <section
+        class="service-grid"
+        aria-labelledby="services-title"
+        id="benefits"
+      >
+        <div class="section-heading">
+          <h2 id="services-title">Service snapshots</h2>
+          <p>Each card tracks fees, perks, and best-use cases.</p>
+        </div>
+        <div class="card-grid">
+          <article class="service-card" data-tags="budget,balanced" data-service>
+            <div class="card-head">
+              <h3>EcoMart Flex</h3>
+              <span class="pill success">Top Value</span>
+            </div>
+            <p class="service-summary">
+              Free pickup spots plus carbon-offset deliveries within 3 days.
+            </p>
+            <ul>
+              <li>Monthly fee: $0</li>
+              <li>Average shipping: $4.50</li>
+              <li>Speed: 2-3 days</li>
+            </ul>
+            <p class="best-for">Best for: students, eco shoppers</p>
+          </article>
+          <article class="service-card" data-tags="balanced,premium" data-service>
+            <div class="card-head">
+              <h3>PrimeBox Ultra</h3>
+              <span class="pill accent">Fastest</span>
+            </div>
+            <p class="service-summary">
+              Unlimited same-day runs in metro areas with bundled streaming perks.
+            </p>
+            <ul>
+              <li>Monthly fee: $14</li>
+              <li>Average shipping: $2</li>
+              <li>Speed: Same day</li>
+            </ul>
+            <p class="best-for">Best for: gift rush, large households</p>
+          </article>
+          <article class="service-card" data-tags="budget" data-service>
+            <div class="card-head">
+              <h3>Neighborhood Loop</h3>
+              <span class="pill neutral">Community</span>
+            </div>
+            <p class="service-summary">
+              Local couriers consolidate neighborhood orders every evening.
+            </p>
+            <ul>
+              <li>Monthly fee: $5</li>
+              <li>Average shipping: $0</li>
+              <li>Speed: Next-day</li>
+            </ul>
+            <p class="best-for">Best for: budget planners, local goods</p>
+          </article>
+          <article class="service-card" data-tags="balanced" data-service>
+            <div class="card-head">
+              <h3>SwiftCart Plus</h3>
+              <span class="pill info">Balanced</span>
+            </div>
+            <p class="service-summary">
+              Predictive routing squeezes two-day delivery into a single evening.
+            </p>
+            <ul>
+              <li>Monthly fee: $9</li>
+              <li>Average shipping: $3.50</li>
+              <li>Speed: 1-2 days</li>
+            </ul>
+            <p class="best-for">Best for: families comparing orders weekly</p>
+          </article>
+          <article class="service-card" data-tags="premium" data-service>
+            <div class="card-head">
+              <h3>PerkPass Elite</h3>
+              <span class="pill premium">VIP</span>
+            </div>
+            <p class="service-summary">
+              Concierge texting, guaranteed 2-hour door-to-door replacements.
+            </p>
+            <ul>
+              <li>Monthly fee: $29</li>
+              <li>Average shipping: Included</li>
+              <li>Speed: Under 2 hours</li>
+            </ul>
+            <p class="best-for">Best for: premium shoppers, gifting</p>
+          </article>
+          <article class="service-card" data-tags="budget,balanced" data-service>
+            <div class="card-head">
+              <h3>CartShare</h3>
+              <span class="pill success">Shared</span>
+            </div>
+            <p class="service-summary">
+              Crowd bundle shipments and split savings automatically.
+            </p>
+            <ul>
+              <li>Monthly fee: $3</li>
+              <li>Average shipping: $1</li>
+              <li>Speed: 2-4 days</li>
+            </ul>
+            <p class="best-for">Best for: roommates, community buyers</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="comparison" id="comparison" aria-labelledby="comparison-title">
+        <div class="section-heading">
+          <h2 id="comparison-title">Compare side-by-side</h2>
+          <p>Fees include promo pricing. Stars represent user sentiment.</p>
+        </div>
+        <div class="table-scroll">
+          <table>
+            <thead>
+              <tr>
+                <th scope="col">Service</th>
+                <th scope="col">Monthly fee</th>
+                <th scope="col">Per-order fee</th>
+                <th scope="col">Avg. arrival</th>
+                <th scope="col">Trust score</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <th scope="row">EcoMart Flex</th>
+                <td>$0</td>
+                <td>$4.50</td>
+                <td>2-3 days</td>
+                <td>★★★★☆</td>
+              </tr>
+              <tr>
+                <th scope="row">PrimeBox Ultra</th>
+                <td>$14</td>
+                <td>$2.00</td>
+                <td>Same day</td>
+                <td>★★★★★</td>
+              </tr>
+              <tr>
+                <th scope="row">Neighborhood Loop</th>
+                <td>$5</td>
+                <td>$0</td>
+                <td>Next day</td>
+                <td>★★★☆☆</td>
+              </tr>
+              <tr>
+                <th scope="row">SwiftCart Plus</th>
+                <td>$9</td>
+                <td>$3.50</td>
+                <td>1-2 days</td>
+                <td>★★★★☆</td>
+              </tr>
+              <tr>
+                <th scope="row">PerkPass Elite</th>
+                <td>$29</td>
+                <td>Included</td>
+                <td>&lt; 2 hours</td>
+                <td>★★★★☆</td>
+              </tr>
+              <tr>
+                <th scope="row">CartShare</th>
+                <td>$3</td>
+                <td>$1</td>
+                <td>2-4 days</td>
+                <td>★★★☆☆</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <section class="benefits" aria-labelledby="benefits-title">
+        <div class="section-heading">
+          <p class="eyebrow">Why CompareCart</p>
+          <h2 id="benefits-title">Designed for on-the-go decisions</h2>
+        </div>
+        <div class="benefit-grid">
+          <article>
+            <h3>Price pulse</h3>
+            <p>Daily monitoring catches hidden fees before you pay.</p>
+          </article>
+          <article>
+            <h3>Speed insights</h3>
+            <p>Track actual delivery times from verified shoppers.</p>
+          </article>
+          <article>
+            <h3>Device-ready</h3>
+            <p>Thumb-friendly cards, smooth scroll, and large tap targets.</p>
+          </article>
+          <article>
+            <h3>Shareable lists</h3>
+            <p>Send quick comparison snapshots to friends or family.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="insights" id="insights" aria-labelledby="insights-title">
+        <div class="section-heading">
+          <p class="eyebrow">Shopper insights</p>
+          <h2 id="insights-title">Data-backed recommendations</h2>
+          <p>
+            Pricing analysis blends merchant promos, loyalty perks, and seasonal
+            shipping surges.
+          </p>
+        </div>
+        <div class="insights-content">
+          <article>
+            <h3>When budget wins</h3>
+            <p>
+              Weeknight orders under $50 save 18% with EcoMart Flex when pickup
+              lockers are nearby.
+            </p>
+          </article>
+          <article>
+            <h3>Where speed matters</h3>
+            <p>
+              PrimeBox Ultra and PerkPass Elite cover 82% of metro zip codes with
+              same-day reliability.
+            </p>
+          </article>
+          <article>
+            <h3>Smart sharing</h3>
+            <p>
+              CartShare’s bundled shipping cuts grocery costs by $9 per cart when
+              three neighbors coordinate.
+            </p>
+          </article>
+        </div>
+        <div class="timeline">
+          <div class="timeline-item">
+            <span class="timeline-label">8:00 AM</span>
+            <p>Price alerts collected across 120 partner retailers.</p>
+          </div>
+          <div class="timeline-separator" aria-hidden="true"></div>
+          <div class="timeline-item">
+            <span class="timeline-label">12:30 PM</span>
+            <p>Delivery speed benchmarks refreshed from community receipts.</p>
+          </div>
+          <div class="timeline-separator" aria-hidden="true"></div>
+          <div class="timeline-item">
+            <span class="timeline-label">4:00 PM</span>
+            <p>Recommendations recalculated for budget, balanced, premium modes.</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="cta">
+        <div>
+          <h2>Ready to shop smarter?</h2>
+          <p>Get weekly alerts when delivery fees drop in your area.</p>
+        </div>
+        <form class="cta-form">
+          <label class="visually-hidden" for="email-input">Email</label>
+          <input
+            id="email-input"
+            type="email"
+            name="email"
+            placeholder="Email address"
+            required
+          />
+          <button type="submit">Send me deals</button>
+        </form>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <p>© <span id="year"></span> CompareCart · Shopper-first pricing intel.</p>
+      <div class="footer-links">
+        <a href="#">Privacy</a>
+        <a href="#">Accessibility</a>
+        <a href="#">Support</a>
+      </div>
+    </footer>
+  </body>
+</html>
